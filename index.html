@@ -97,10 +97,10 @@ table{width:100%;border-collapse:collapse;margin-top:18px;font-size:14.5px}
 td{padding:11px 0;border-bottom:1px solid var(--line);vertical-align:top}
 td:first-child{color:var(--soft);width:38%;padding-right:12px}
 
-.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
 @media(max-width:980px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
-.step img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px;margin-bottom:12px}
+.step img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;margin-bottom:12px}
 .step h3{font-size:15.5px;margin-bottom:4px}
 .step p{font-size:13.5px;color:var(--soft);margin:0}
 
@@ -158,7 +158,6 @@ footer .socs a{border-color:#3a3732;color:#e9e4da;padding:0;display:inline-flex}
    <a href="#shop" data-en="Shop" data-es="Tienda">Shop</a>
    <a href="#origin" data-en="Origin" data-es="Origen">Origin</a>
    <a href="#process" data-en="Process" data-es="Proceso">Process</a>
-   <a href="#gallery" data-en="Gallery" data-es="Galería">Gallery</a>
    <a href="#brew" data-en="Brew" data-es="Preparación">Brew</a>
    <a href="#about" data-en="About" data-es="Nosotros">About</a>
    <a href="#contact" data-en="Contact" data-es="Contacto">Contact</a>
@@ -216,7 +215,7 @@ footer .socs a{border-color:#3a3732;color:#e9e4da;padding:0;display:inline-flex}
 
 <section id="origin" class="paper">
  <div class="w two">
-  <img class="ph" src="img/origen-hero.jpg" alt="Coffee farmer looking over the mountains of Antioquia" loading="lazy">
+  <img class="ph" src="img/origen-cerezas.jpg" alt="Ripe coffee cherries on our farm in El Retiro, Antioquia" loading="lazy">
   <div>
    <p class="eyebrow" data-en="Origin" data-es="Origen">Origin</p>
    <h2 data-en="From the mountains of Antioquia" data-es="Desde las montañas de Antioquia">From the mountains of Antioquia</h2>
@@ -236,13 +235,6 @@ footer .socs a{border-color:#3a3732;color:#e9e4da;padding:0;display:inline-flex}
  <div class="w">
   <div class="head"><div><p class="eyebrow" data-en="Process" data-es="Proceso">Process</p><h2 data-en="From origin to your cup" data-es="Del origen a tu taza">From origin to your cup</h2></div></div>
   <div class="steps" id="steps"></div>
- </div>
-</section>
-
-<section id="gallery" class="gal">
- <div class="w">
-  <div class="head"><div><p class="eyebrow" data-en="From our farm" data-es="Desde nuestra finca">From our farm</p><h2 data-en="Real photos of our process" data-es="Fotos reales de nuestro proceso">Real photos of our process</h2></div><p class="muted" data-en="El Retiro, Antioquia, Colombia." data-es="El Retiro, Antioquia, Colombia.">El Retiro, Antioquia, Colombia.</p></div>
-  <div class="album" id="album" tabindex="0" aria-label="Photo album"></div>
  </div>
 </section>
 
@@ -266,9 +258,9 @@ footer .socs a{border-color:#3a3732;color:#e9e4da;padding:0;display:inline-flex}
    <p class="muted" data-en="Good coffee is the result of a conscious, well made process." data-es="El buen café es el resultado de un proceso consciente y bien elaborado.">Good coffee is the result of a conscious, well made process.</p>
   </div>
   <div class="pics">
-   <img src="img/bolsa-01-portada.jpg" alt="Coffee Logic bag with a glass of coffee" loading="lazy">
+   <img src="img/bolsa-02-taza.jpg" alt="Coffee Logic bag with a cup of coffee" loading="lazy">
    <img src="img/bolsa-03-ventana.jpg" alt="Coffee Logic bags by the window" loading="lazy">
-   <img src="img/bolsa-06-paquete-2.jpg" alt="Coffee Logic bags ready to ship" loading="lazy">
+   <img src="img/g1-cerezas.jpg" alt="Coffee cherries on our farm" loading="lazy">
   </div>
  </div>
 </section>
@@ -323,26 +315,17 @@ const P=[
  {img:'drips-2',u:'colombian-coffee-drip-bags-box-of-20-caja-de-20-drips',p:'US$47.99',en:['Drip Bags · Box of 20','11 g single serve bags',''],es:['Drips · Caja de 20','Sobres individuales de 11 g','']}
 ];
 const ST=[
- {en:['Growing','Castillo Arabica at 1,900 m.'],es:['Cultivo','Arábica Castillo a 1.900 m.']},
- {en:['Fermentation','24 h in cherry, 24 h after pulping.'],es:['Fermentación','24 h en cereza, 24 h tras despulpar.']},
- {en:['Drying','Controlled drying keeps its sweetness.'],es:['Secado','Secado controlado que conserva su dulzor.']},
- {en:['Roasting','Medium roast, in the region.'],es:['Tostión','Tostión media, en la región.']},
- {en:['Packaging','High barrier bags for freshness.'],es:['Empaque','Bolsas de alta barrera para la frescura.']},
- {en:['Delivery','From Antioquia to Florida.'],es:['Entrega','De Antioquia a Florida.']}
-];
-const AL=[
- ['g1-cerezas',{en:'Ripe cherries on the tree',es:'Cerezas maduras en la planta'}],
- ['g2-pergamino',{en:'Washed parchment coffee',es:'Café pergamino lavado'}],
- ['g3-marquesina',{en:'Solar drying tunnel',es:'Marquesina de secado solar'}],
- ['g4-verde',{en:'Green coffee, ready to roast',es:'Café verde, listo para tostar'}],
- ['g5-tostado',{en:'Medium roast',es:'Tostión media'}]
+ {img:'g2-pergamino',en:['Fermentation and washing','24 h in cherry and 24 h after pulping, then washed.'],es:['Fermentación y lavado','24 h en cereza y 24 h tras el despulpado, luego lavado.']},
+ {img:'g3-marquesina',en:['Solar drying','Dried slowly in our solar tunnel to keep its sweetness.'],es:['Secado solar','Secado lento en nuestra marquesina para conservar su dulzor.']},
+ {img:'g4-verde',en:['Green coffee','Hulled and selected bean by bean.'],es:['Café verde','Trillado y seleccionado grano a grano.']},
+ {img:'g5-tostado',en:['Roasting','Medium roast, in the same region.'],es:['Tostión','Tostión media, en la misma región.']},
+ {img:'bolsa-06-paquete-2',en:['Packaging','High barrier bags, ready for Florida.'],es:['Empaque','Bolsas de alta barrera, listas para Florida.']}
 ];
 const GO={en:'View product',es:'Ver producto'};
 let L='en';
 function render(){
  document.getElementById('prods').innerHTML=P.map(x=>{const t=x[L];return `<a class="card" href="${S+x.u}"><div class="im"><img src="img/${x.img}.jpg" alt="${t[0]}" loading="lazy">${t[2]?`<span class="tag">${t[2]}</span>`:''}</div><h3>${t[0]}</h3><p class="d">${t[1]}</p><div class="pr">${x.p}${x.old?`<s>${x.old}</s>`:''}</div><span class="go">${GO[L]}</span></a>`}).join('');
- document.getElementById('steps').innerHTML=ST.map((x,i)=>`<div class="step"><img src="img/paso${i+1}.jpg" alt="" loading="lazy"><h3>${x[L][0]}</h3><p>${x[L][1]}</p></div>`).join('');
- document.getElementById('album').innerHTML=AL.map(([f,c])=>`<figure><img src="img/${f}.jpg" alt="${c[L]}" loading="lazy"><figcaption>${c[L]}</figcaption></figure>`).join('');
+ document.getElementById('steps').innerHTML=ST.map((x,i)=>`<div class="step"><img src="img/${x.img}.jpg" alt="${x[L][0]}" loading="lazy"><h3>${x[L][0]}</h3><p>${x[L][1]}</p></div>`).join('');
  document.querySelectorAll('[data-en]').forEach(e=>{e.textContent=e.dataset[L]});
  document.documentElement.lang=L;
  document.getElementById('b-en').setAttribute('aria-pressed',L==='en');
